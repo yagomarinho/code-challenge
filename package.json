@@ -1,0 +1,24 @@
+{
+  "name": "@yagomarinho/code-challenge",
+  "description": "A curated collection of coding challenges solved with a focus on clean code, clear reasoning, and interview-ready explanations.",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yagomarinho/code-challenge.git"
+  },
+  "author": {
+    "name": "Yago Marinho",
+    "email": "marinho.rj2@hotmail.com"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}

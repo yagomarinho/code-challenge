@@ -1,0 +1,19 @@
+{
+  "name": "@tasks/back",
+  "version": "0.1.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsnd --respawn --transpile-only --ignore-watch node_modules src/index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@tasks/contracts": "*",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6"
+  }
+}

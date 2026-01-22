@@ -1,1 +1,19 @@
+# dependencies
 node_modules/
+
+# env files
+.env
+
+# test environment
+coverage
+
+# log and yarn files
+*.log*
+yarn.lock*
+
+# prisma migrations
+migrations/
+generated/
+
+# scripts
+scripts/

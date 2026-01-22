@@ -1,0 +1,6 @@
+# Tarefas
+
+[] - Agora preciso fazer o fluxo de Oauth 2.0 com login github
+[] - Criar o fluxo de login com o servidor
+[] - Criar o middleware de verificação de autenticação
+[] - middleware de validação de login

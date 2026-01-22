@@ -1,0 +1,17 @@
+Quais são as entities que eu preciso para esse domínio
+
+- User
+- Session
+
+Quais ações o usuário executa
+
+- Faz login com Oauth 2.0
+    POST /login
+- Desloga da sessão (revoke token)
+    DELETE /login
+- Visualiza o seu perfil
+    GET /profile/me
+- Visualiza a sessão ativa
+    GET /login/active
+- Atualiza o nome do perfil depois de logado
+    PATCH /profile/me/name

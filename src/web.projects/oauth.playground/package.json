@@ -1,0 +1,30 @@
+{
+  "name": "@oauth.playground/oauth.playground",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ]
+  },
+  "scripts": {
+    "rm": "node ./scripts/rm.js",
+    "typecheck": "tsc -b --noEmit",
+    "typecheck:only-files": "yarn tsc -b --noEmit --pretty false 2>&1 | grep -E \"^[^ ]+.ts\" | cut -d'(' -f1 | sort -u"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.0.9",
+    "eslint": "^9.39.2",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jest": "^29.12.1",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^17.0.0",
+    "prettier": "^3.8.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.53.1"
+  }
+}

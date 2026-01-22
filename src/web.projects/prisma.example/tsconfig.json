@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": true,
+    "incremental": true
+  },
+  "files": [],
+  "references": [{ "path": "./packages/back" }]
+}
